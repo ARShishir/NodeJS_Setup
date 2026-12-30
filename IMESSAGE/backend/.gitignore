@@ -8,3 +8,20 @@ dist/
 build/
 .vscode/
 .idea/
+# .gitignore ঠিকভাবে লিখো (সবচেয়ে সহজ)
+@"
+node_modules/
+.env
+.env.*
+!.env.example
+dist/
+build/
+*.log
+.DS_Store
+.vscode/
+.idea/
+"@ | Out-File -FilePath .gitignore -Encoding utf8
+
+# Verify
+git check-ignore -v node_modules
+git check-ignore -v .env
