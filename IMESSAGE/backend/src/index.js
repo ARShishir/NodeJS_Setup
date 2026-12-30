@@ -4,7 +4,7 @@ import dotenv from 'dotenv';
 
 dotenv.config();
 
-console.log("DB_URL:", process.env.DB_URL);
+console.log("MONGO_URL:", process.env.MONGO_URL);
 const PORT = process.env.PORT;
 
 
