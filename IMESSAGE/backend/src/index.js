@@ -16,7 +16,7 @@ const FRONTEND_URL = process.env.FRONTEND_URL;
 
 const publicDir = path.join(process.cwd(), 'public');
 
-
+app.use("api/webhooks/clerk",express.raw({type: "application/json"})); // Use express.raw() for the Clerk webhook route
 app.use(express.json());
 app.use(clerkMiddleware())
 app.use(cors({origin: FRONTEND_URL, credentials: true})); // Enable CORS for the frontend URL
@@ -41,8 +41,7 @@ app.listen(PORT, () => {
   connectDB();
   console.log('Shishir Server is running on PORT:', PORT)
 
-
-  if (process.env.NODE_ENV === "production") job.
-  start();
+//  if (process.env.NODE_ENV === "production") job.
+//start();
   
 });
