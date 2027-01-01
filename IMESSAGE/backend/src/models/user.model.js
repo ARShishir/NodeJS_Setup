@@ -29,6 +29,6 @@ const userSchema = new mongose.Schema(
 // is Member Since 2026 CreateDate
 // CreateAt, UpdatedAt are automatically added by timestamps: true
 // Create a model based on the schema
-const Users = mongoose.model("Users", userSchema);
+const Users = mongose.model("Users", userSchema);
 
 export default Users;
