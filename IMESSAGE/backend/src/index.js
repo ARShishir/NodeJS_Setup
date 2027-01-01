@@ -2,18 +2,11 @@ import "dotenv/config";
 import express from 'express';
 import Users from './models/user.model.js';
 import { connectDB } from './lib/db.js';
-import { clerkMiddleware } from '@clerk/nextjs/server';
+import { clerkMiddleware } from '@clerk/express'
 import cors from 'cors';
 
 import fs from 'fs';
 import path from 'path';
-
-
-
-
-
-
-
 
 
 
