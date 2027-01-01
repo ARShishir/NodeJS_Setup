@@ -24,8 +24,8 @@ app.use(cors({origin: FRONTEND_URL, credentials: true})); // Enable CORS for the
 
 
 
-app.get('/checkendpoint', (req, res) => {
-  res.status(200).json({ message: 'Shishir Server And API Is Running!' });
+app.get('/health', (req, res) => {
+  res.status(200).json({ message: 'Welcome to the Shishir World!' });
 });
 
 
